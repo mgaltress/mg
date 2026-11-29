@@ -1,16 +1,16 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-11-24T01:42:12+00:00",
+  "generated_at": "2026-11-29T21:48:00+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
-  "data_through": "2026-11-20",
+  "data_through": "2026-11-27",
   "sources": {
    "session_exports": [
     "submissions_09_26_2026.csv"
    ],
    "sessions_from_exports": 120,
-   "sessions_from_api_capture": 59,
+   "sessions_from_api_capture": 61,
    "sessions_unlinked_to_company": 0,
    "companies": 94,
    "engagements": 81
@@ -4472,6 +4472,41 @@
    "type": null,
    "topics": [
     "Accounting & Finance"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-11-27",
+   "date_estimated": false,
+   "company": 86,
+   "mentor": "Bob Sears",
+   "co_mentors": [
+    "Michael Woods"
+   ],
+   "co_mentoring": true,
+   "mentor_hours": 1.0,
+   "co_mentor_hours": 1.0,
+   "type": "Email",
+   "topics": [
+    "Operations"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-11-27",
+   "date_estimated": false,
+   "company": 87,
+   "mentor": "Bob Sears",
+   "co_mentors": [
+    "Rick Hancock"
+   ],
+   "co_mentoring": true,
+   "mentor_hours": 1.0,
+   "co_mentor_hours": 1.0,
+   "type": "Email",
+   "topics": [
+    "Business Startup",
+    "Marketing"
    ],
    "source": "api"
   }
