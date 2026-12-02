@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-01T04:45:27+00:00",
+  "generated_at": "2026-12-02T12:30:13+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
   "data_through": "2026-11-27",
@@ -12,7 +12,7 @@
    "sessions_from_exports": 120,
    "sessions_from_api_capture": 61,
    "sessions_unlinked_to_company": 0,
-   "companies": 94,
+   "companies": 93,
    "engagements": 82
   },
   "definitions": {
@@ -731,7 +731,7 @@
    "id": 47,
    "created": "2026-06",
    "pre_launch": false,
-   "industry": "Manufacturing & Production",
+   "industry": "Professional & Business Services",
    "ownership": [],
    "employees": null,
    "referral": [],
@@ -741,7 +741,7 @@
    "id": 48,
    "created": "2026-06",
    "pre_launch": false,
-   "industry": "Professional & Business Services",
+   "industry": "Manufacturing & Production",
    "ownership": [],
    "employees": null,
    "referral": [],
@@ -751,7 +751,7 @@
    "id": 49,
    "created": "2026-06",
    "pre_launch": false,
-   "industry": "Manufacturing & Production",
+   "industry": null,
    "ownership": [],
    "employees": null,
    "referral": [],
@@ -761,7 +761,7 @@
    "id": 50,
    "created": "2026-06",
    "pre_launch": false,
-   "industry": null,
+   "industry": "Real Estate & Property Services",
    "ownership": [],
    "employees": null,
    "referral": [],
@@ -771,16 +771,6 @@
    "id": 51,
    "created": "2026-06",
    "pre_launch": false,
-   "industry": "Real Estate & Property Services",
-   "ownership": [],
-   "employees": null,
-   "referral": [],
-   "areas_requested": []
-  },
-  {
-   "id": 52,
-   "created": "2026-06",
-   "pre_launch": false,
    "industry": null,
    "ownership": [],
    "employees": null,
@@ -788,7 +778,7 @@
    "areas_requested": []
   },
   {
-   "id": 53,
+   "id": 52,
    "created": "2026-06",
    "pre_launch": false,
    "industry": "Technology / Software / IT",
@@ -807,7 +797,7 @@
    ]
   },
   {
-   "id": 54,
+   "id": 53,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Food & Beverage",
@@ -824,7 +814,7 @@
    ]
   },
   {
-   "id": 55,
+   "id": 54,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -842,7 +832,7 @@
    ]
   },
   {
-   "id": 56,
+   "id": 55,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Technology / Software / IT",
@@ -860,7 +850,7 @@
    ]
   },
   {
-   "id": 57,
+   "id": 56,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Food & Beverage",
@@ -877,7 +867,7 @@
    ]
   },
   {
-   "id": 58,
+   "id": 57,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -893,7 +883,7 @@
    ]
   },
   {
-   "id": 59,
+   "id": 58,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Education & Training",
@@ -910,7 +900,7 @@
    ]
   },
   {
-   "id": 60,
+   "id": 59,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -924,7 +914,7 @@
    "areas_requested": []
   },
   {
-   "id": 61,
+   "id": 60,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Construction & Trades",
@@ -941,7 +931,7 @@
    ]
   },
   {
-   "id": 62,
+   "id": 61,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Technology / Software / IT",
@@ -959,7 +949,7 @@
    ]
   },
   {
-   "id": 63,
+   "id": 62,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Education & Training",
@@ -976,7 +966,7 @@
    ]
   },
   {
-   "id": 64,
+   "id": 63,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -995,7 +985,7 @@
    ]
   },
   {
-   "id": 65,
+   "id": 64,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Construction & Trades",
@@ -1012,7 +1002,7 @@
    ]
   },
   {
-   "id": 66,
+   "id": 65,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Health, Wellness & Personal Care",
@@ -1029,7 +1019,7 @@
    ]
   },
   {
-   "id": 67,
+   "id": 66,
    "created": "2026-07",
    "pre_launch": false,
    "industry": "Retail (Brick-and-Mortar)",
@@ -1047,7 +1037,7 @@
    ]
   },
   {
-   "id": 68,
+   "id": 67,
    "created": "2026-08",
    "pre_launch": false,
    "industry": "Health, Wellness & Personal Care",
@@ -1065,7 +1055,7 @@
    ]
   },
   {
-   "id": 69,
+   "id": 68,
    "created": "2026-08",
    "pre_launch": false,
    "industry": "Health, Wellness & Personal Care",
@@ -1085,7 +1075,7 @@
    ]
   },
   {
-   "id": 70,
+   "id": 69,
    "created": "2026-08",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -1102,7 +1092,7 @@
    ]
   },
   {
-   "id": 71,
+   "id": 70,
    "created": "2026-08",
    "pre_launch": false,
    "industry": "Health, Wellness & Personal Care",
@@ -1120,7 +1110,7 @@
    ]
   },
   {
-   "id": 72,
+   "id": 71,
    "created": "2026-08",
    "pre_launch": false,
    "industry": "Real Estate & Property Services",
@@ -1136,7 +1126,7 @@
    ]
   },
   {
-   "id": 73,
+   "id": 72,
    "created": "2026-08",
    "pre_launch": false,
    "industry": "Construction & Trades",
@@ -1153,7 +1143,7 @@
    ]
   },
   {
-   "id": 74,
+   "id": 73,
    "created": "2026-09",
    "pre_launch": false,
    "industry": "Technology / Software / IT",
@@ -1172,7 +1162,7 @@
    ]
   },
   {
-   "id": 75,
+   "id": 74,
    "created": "2026-09",
    "pre_launch": false,
    "industry": "Technology / Software / IT",
@@ -1190,7 +1180,7 @@
    ]
   },
   {
-   "id": 76,
+   "id": 75,
    "created": "2026-09",
    "pre_launch": false,
    "industry": "Other",
@@ -1207,7 +1197,7 @@
    ]
   },
   {
-   "id": 77,
+   "id": 76,
    "created": "2026-09",
    "pre_launch": false,
    "industry": "Manufacturing & Production",
@@ -1225,7 +1215,7 @@
    ]
   },
   {
-   "id": 78,
+   "id": 77,
    "created": "2026-09",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -1241,7 +1231,7 @@
    ]
   },
   {
-   "id": 79,
+   "id": 78,
    "created": "2026-09",
    "pre_launch": false,
    "industry": "Nonprofit / Social Enterprise",
@@ -1257,7 +1247,7 @@
    ]
   },
   {
-   "id": 80,
+   "id": 79,
    "created": "2026-09",
    "pre_launch": false,
    "industry": "Food & Beverage",
@@ -1277,7 +1267,7 @@
    ]
   },
   {
-   "id": 81,
+   "id": 80,
    "created": "2026-09",
    "pre_launch": false,
    "industry": "Food & Beverage",
@@ -1297,7 +1287,7 @@
    ]
   },
   {
-   "id": 82,
+   "id": 81,
    "created": "2026-10",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -1313,7 +1303,7 @@
    ]
   },
   {
-   "id": 83,
+   "id": 82,
    "created": "2026-10",
    "pre_launch": false,
    "industry": "Education & Training",
@@ -1330,7 +1320,7 @@
    ]
   },
   {
-   "id": 84,
+   "id": 83,
    "created": "2026-10",
    "pre_launch": false,
    "industry": "Health, Wellness & Personal Care",
@@ -1346,7 +1336,7 @@
    ]
   },
   {
-   "id": 85,
+   "id": 84,
    "created": "2026-10",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -1363,7 +1353,7 @@
    ]
   },
   {
-   "id": 86,
+   "id": 85,
    "created": "2026-10",
    "pre_launch": false,
    "industry": "Food & Beverage",
@@ -1382,7 +1372,7 @@
    ]
   },
   {
-   "id": 87,
+   "id": 86,
    "created": "2026-10",
    "pre_launch": false,
    "industry": "Education & Training",
@@ -1398,7 +1388,7 @@
    ]
   },
   {
-   "id": 88,
+   "id": 87,
    "created": "2026-10",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -1419,7 +1409,7 @@
    ]
   },
   {
-   "id": 89,
+   "id": 88,
    "created": "2026-11",
    "pre_launch": false,
    "industry": "Other",
@@ -1436,7 +1426,7 @@
    ]
   },
   {
-   "id": 90,
+   "id": 89,
    "created": "2026-11",
    "pre_launch": false,
    "industry": "Professional & Business Services",
@@ -1454,7 +1444,7 @@
    ]
   },
   {
-   "id": 91,
+   "id": 90,
    "created": "2026-11",
    "pre_launch": false,
    "industry": "Health, Wellness & Personal Care",
@@ -1471,7 +1461,7 @@
    ]
   },
   {
-   "id": 92,
+   "id": 91,
    "created": "2026-11",
    "pre_launch": false,
    "industry": "Health, Wellness & Personal Care",
@@ -1487,7 +1477,7 @@
    ]
   },
   {
-   "id": 93,
+   "id": 92,
    "created": "2026-11",
    "pre_launch": false,
    "industry": "Retail (Brick-and-Mortar)",
@@ -1505,7 +1495,7 @@
    ]
   },
   {
-   "id": 94,
+   "id": 93,
    "created": "2026-11",
    "pre_launch": false,
    "industry": "Technology / Software / IT",
@@ -2169,7 +2159,7 @@
   {
    "date": "2026-06-29",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -2258,7 +2248,7 @@
   {
    "date": "2026-07-07",
    "date_estimated": false,
-   "company": 56,
+   "company": 55,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2340,7 +2330,7 @@
   {
    "date": "2026-07-15",
    "date_estimated": false,
-   "company": 57,
+   "company": 56,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2355,7 +2345,7 @@
   {
    "date": "2026-07-15",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [],
    "co_mentoring": true,
@@ -2403,7 +2393,7 @@
   {
    "date": "2026-07-20",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -2423,7 +2413,7 @@
   {
    "date": "2026-07-22",
    "date_estimated": false,
-   "company": 62,
+   "company": 61,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2492,7 +2482,7 @@
   {
    "date": "2026-07-27",
    "date_estimated": false,
-   "company": 62,
+   "company": 61,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2511,7 +2501,7 @@
   {
    "date": "2026-07-27",
    "date_estimated": false,
-   "company": 59,
+   "company": 58,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2527,7 +2517,7 @@
   {
    "date": "2026-07-27",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -2563,7 +2553,7 @@
   {
    "date": "2026-07-29",
    "date_estimated": false,
-   "company": 64,
+   "company": 63,
    "mentor": "Gregg Hart",
    "co_mentors": [
     "Christina Bubel"
@@ -2598,7 +2588,7 @@
   {
    "date": "2026-07-29",
    "date_estimated": false,
-   "company": 56,
+   "company": 55,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2615,7 +2605,7 @@
   {
    "date": "2026-07-30",
    "date_estimated": false,
-   "company": 67,
+   "company": 66,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2631,7 +2621,7 @@
   {
    "date": "2026-07-31",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2647,7 +2637,7 @@
   {
    "date": "2026-08-03",
    "date_estimated": true,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2714,7 +2704,7 @@
   {
    "date": "2026-08-05",
    "date_estimated": true,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2727,7 +2717,7 @@
   {
    "date": "2026-08-05",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -2763,7 +2753,7 @@
   {
    "date": "2026-08-06",
    "date_estimated": false,
-   "company": 61,
+   "company": 60,
    "mentor": "Tom Phillips",
    "co_mentors": [
     "Michael Kramer"
@@ -2780,7 +2770,7 @@
   {
    "date": "2026-08-07",
    "date_estimated": true,
-   "company": 68,
+   "company": 67,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2796,7 +2786,7 @@
   {
    "date": "2026-08-07",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2811,7 +2801,7 @@
   {
    "date": "2026-08-07",
    "date_estimated": false,
-   "company": 58,
+   "company": 57,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2827,7 +2817,7 @@
   {
    "date": "2026-08-09",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -2847,7 +2837,7 @@
   {
    "date": "2026-08-13",
    "date_estimated": false,
-   "company": 56,
+   "company": 55,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2865,7 +2855,7 @@
   {
    "date": "2026-08-13",
    "date_estimated": false,
-   "company": 67,
+   "company": 66,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2898,7 +2888,7 @@
   {
    "date": "2026-08-17",
    "date_estimated": false,
-   "company": 65,
+   "company": 64,
    "mentor": "Amari Trelles",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2929,7 +2919,7 @@
   {
    "date": "2026-08-17",
    "date_estimated": false,
-   "company": 67,
+   "company": 66,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -2959,7 +2949,7 @@
   {
    "date": "2026-08-19",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3006,7 +2996,7 @@
   {
    "date": "2026-08-20",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -3041,7 +3031,7 @@
   {
    "date": "2026-08-21",
    "date_estimated": false,
-   "company": 68,
+   "company": 67,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3058,7 +3048,7 @@
   {
    "date": "2026-08-25",
    "date_estimated": false,
-   "company": 57,
+   "company": 56,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3090,7 +3080,7 @@
   {
    "date": "2026-08-26",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -3124,7 +3114,7 @@
   {
    "date": "2026-08-27",
    "date_estimated": false,
-   "company": 72,
+   "company": 71,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3140,7 +3130,7 @@
   {
    "date": "2026-08-31",
    "date_estimated": false,
-   "company": 69,
+   "company": 68,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3155,7 +3145,7 @@
   {
    "date": "2026-09-01",
    "date_estimated": false,
-   "company": 56,
+   "company": 55,
    "mentor": "Tom Phillips",
    "co_mentors": [
     "Michael Galtress",
@@ -3175,7 +3165,7 @@
   {
    "date": "2026-09-01",
    "date_estimated": false,
-   "company": 79,
+   "company": 78,
    "mentor": "Bob Sears",
    "co_mentors": [
     "Tom Phillips"
@@ -3208,7 +3198,7 @@
   {
    "date": "2026-09-02",
    "date_estimated": true,
-   "company": 65,
+   "company": 64,
    "mentor": "Amari Trelles",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3221,7 +3211,7 @@
   {
    "date": "2026-09-02",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -3240,7 +3230,7 @@
   {
    "date": "2026-09-02",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3291,7 +3281,7 @@
   {
    "date": "2026-09-03",
    "date_estimated": false,
-   "company": 73,
+   "company": 72,
    "mentor": "Scott Kornspan",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3306,7 +3296,7 @@
   {
    "date": "2026-09-04",
    "date_estimated": false,
-   "company": 68,
+   "company": 67,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3322,7 +3312,7 @@
   {
    "date": "2026-09-04",
    "date_estimated": false,
-   "company": 71,
+   "company": 70,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3337,7 +3327,7 @@
   {
    "date": "2026-09-08",
    "date_estimated": false,
-   "company": 70,
+   "company": 69,
    "mentor": "John Jaworski",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3368,7 +3358,7 @@
   {
    "date": "2026-09-10",
    "date_estimated": false,
-   "company": 72,
+   "company": 71,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3400,7 +3390,7 @@
   {
    "date": "2026-09-14",
    "date_estimated": false,
-   "company": 69,
+   "company": 68,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3449,7 +3439,7 @@
   {
    "date": "2026-09-16",
    "date_estimated": false,
-   "company": 70,
+   "company": 69,
    "mentor": "John Jaworski",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3464,7 +3454,7 @@
   {
    "date": "2026-09-17",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3479,7 +3469,7 @@
   {
    "date": "2026-09-22",
    "date_estimated": false,
-   "company": 58,
+   "company": 57,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3511,7 +3501,7 @@
   {
    "date": "2026-09-24",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3527,7 +3517,7 @@
   {
    "date": "2026-09-24",
    "date_estimated": false,
-   "company": 79,
+   "company": 78,
    "mentor": "Bob Sears",
    "co_mentors": [
     "Tom Phillips"
@@ -3545,7 +3535,7 @@
   {
    "date": "2026-09-29",
    "date_estimated": false,
-   "company": 68,
+   "company": 67,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3561,7 +3551,7 @@
   {
    "date": "2026-09-29",
    "date_estimated": false,
-   "company": 77,
+   "company": 76,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3577,7 +3567,7 @@
   {
    "date": "2026-10-01",
    "date_estimated": false,
-   "company": 72,
+   "company": 71,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3596,7 +3586,7 @@
   {
    "date": "2026-10-02",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -3613,7 +3603,7 @@
   {
    "date": "2026-10-03",
    "date_estimated": false,
-   "company": 70,
+   "company": 69,
    "mentor": "John Jaworski",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3628,7 +3618,7 @@
   {
    "date": "2026-10-05",
    "date_estimated": false,
-   "company": 69,
+   "company": 68,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3643,7 +3633,7 @@
   {
    "date": "2026-10-05",
    "date_estimated": false,
-   "company": 82,
+   "company": 81,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3659,7 +3649,7 @@
   {
    "date": "2026-10-06",
    "date_estimated": false,
-   "company": 85,
+   "company": 84,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3691,7 +3681,7 @@
   {
    "date": "2026-10-07",
    "date_estimated": false,
-   "company": 78,
+   "company": 77,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3722,7 +3712,7 @@
   {
    "date": "2026-10-08",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3753,7 +3743,7 @@
   {
    "date": "2026-10-09",
    "date_estimated": false,
-   "company": 77,
+   "company": 76,
    "mentor": "Tom Phillips",
    "co_mentors": [
     "Catherine Gee"
@@ -3770,7 +3760,7 @@
   {
    "date": "2026-10-09",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -3789,7 +3779,7 @@
   {
    "date": "2026-10-12",
    "date_estimated": false,
-   "company": 70,
+   "company": 69,
    "mentor": "John Jaworski",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3819,7 +3809,7 @@
   {
    "date": "2026-10-13",
    "date_estimated": false,
-   "company": 56,
+   "company": 55,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3836,7 +3826,7 @@
   {
    "date": "2026-10-13",
    "date_estimated": false,
-   "company": 80,
+   "company": 79,
    "mentor": "Tom Phillips",
    "co_mentors": [
     "Christina Bubel"
@@ -3857,7 +3847,7 @@
   {
    "date": "2026-10-14",
    "date_estimated": false,
-   "company": 76,
+   "company": 75,
    "mentor": "Bob Sears",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3872,7 +3862,7 @@
   {
    "date": "2026-10-15",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3887,7 +3877,7 @@
   {
    "date": "2026-10-19",
    "date_estimated": false,
-   "company": 83,
+   "company": 82,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3902,7 +3892,7 @@
   {
    "date": "2026-10-19",
    "date_estimated": false,
-   "company": 84,
+   "company": 83,
    "mentor": "Ira Weingarten",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3917,7 +3907,7 @@
   {
    "date": "2026-10-20",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3964,7 +3954,7 @@
   {
    "date": "2026-10-21",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [],
    "co_mentoring": false,
@@ -3979,7 +3969,7 @@
   {
    "date": "2026-10-21",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4013,7 +4003,7 @@
   {
    "date": "2026-10-22",
    "date_estimated": false,
-   "company": 62,
+   "company": 61,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4047,7 +4037,7 @@
   {
    "date": "2026-10-22",
    "date_estimated": false,
-   "company": 57,
+   "company": 56,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4063,7 +4053,7 @@
   {
    "date": "2026-10-23",
    "date_estimated": false,
-   "company": 87,
+   "company": 86,
    "mentor": "Bob Sears",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4097,7 +4087,7 @@
   {
    "date": "2026-10-27",
    "date_estimated": false,
-   "company": 82,
+   "company": 81,
    "mentor": "Tom Phillips",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4116,7 +4106,7 @@
   {
    "date": "2026-10-28",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": null,
    "co_mentors": [
     "Michael Woods"
@@ -4133,7 +4123,7 @@
   {
    "date": "2026-10-28",
    "date_estimated": false,
-   "company": 87,
+   "company": 86,
    "mentor": "Bob Sears",
    "co_mentors": [],
    "co_mentoring": true,
@@ -4150,7 +4140,7 @@
   {
    "date": "2026-10-29",
    "date_estimated": false,
-   "company": 86,
+   "company": 85,
    "mentor": "Bob Sears",
    "co_mentors": [
     "Michael Woods"
@@ -4168,7 +4158,7 @@
   {
    "date": "2026-10-29",
    "date_estimated": false,
-   "company": 58,
+   "company": 57,
    "mentor": "Gregg Hart",
    "co_mentors": [
     "Eric Saltzman"
@@ -4185,7 +4175,7 @@
   {
    "date": "2026-11-02",
    "date_estimated": false,
-   "company": 69,
+   "company": 68,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4200,7 +4190,7 @@
   {
    "date": "2026-11-02",
    "date_estimated": false,
-   "company": 84,
+   "company": 83,
    "mentor": "Ira Weingarten",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4215,7 +4205,7 @@
   {
    "date": "2026-11-04",
    "date_estimated": false,
-   "company": 83,
+   "company": 82,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4230,7 +4220,7 @@
   {
    "date": "2026-11-05",
    "date_estimated": false,
-   "company": 76,
+   "company": 75,
    "mentor": "Bob Sears",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4245,7 +4235,7 @@
   {
    "date": "2026-11-06",
    "date_estimated": false,
-   "company": 86,
+   "company": 85,
    "mentor": "Bob Sears",
    "co_mentors": [
     "Michael Woods"
@@ -4264,7 +4254,7 @@
   {
    "date": "2026-11-07",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4282,7 +4272,7 @@
   {
    "date": "2026-11-10",
    "date_estimated": false,
-   "company": 89,
+   "company": 88,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4300,7 +4290,7 @@
   {
    "date": "2026-11-13",
    "date_estimated": false,
-   "company": 88,
+   "company": 87,
    "mentor": "Ira Weingarten",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4316,7 +4306,7 @@
   {
    "date": "2026-11-16",
    "date_estimated": false,
-   "company": 66,
+   "company": 65,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4331,7 +4321,7 @@
   {
    "date": "2026-11-16",
    "date_estimated": false,
-   "company": 69,
+   "company": 68,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4346,7 +4336,7 @@
   {
    "date": "2026-11-16",
    "date_estimated": false,
-   "company": 87,
+   "company": 86,
    "mentor": "Bob Sears",
    "co_mentors": [
     "Rick Hancock"
@@ -4380,7 +4370,7 @@
   {
    "date": "2026-11-17",
    "date_estimated": false,
-   "company": 70,
+   "company": 69,
    "mentor": "John Jaworski",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4395,7 +4385,7 @@
   {
    "date": "2026-11-18",
    "date_estimated": false,
-   "company": 79,
+   "company": 78,
    "mentor": "Bob Sears",
    "co_mentors": [
     "Tom Phillips"
@@ -4413,7 +4403,7 @@
   {
    "date": "2026-11-18",
    "date_estimated": false,
-   "company": 54,
+   "company": 53,
    "mentor": "Scott Kornspan",
    "co_mentors": [
     "Michael Woods"
@@ -4431,7 +4421,7 @@
   {
    "date": "2026-11-19",
    "date_estimated": false,
-   "company": 78,
+   "company": 77,
    "mentor": "Mitra Cline",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4446,7 +4436,7 @@
   {
    "date": "2026-11-19",
    "date_estimated": false,
-   "company": 87,
+   "company": 86,
    "mentor": "Bob Sears",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4463,7 +4453,7 @@
   {
    "date": "2026-11-20",
    "date_estimated": false,
-   "company": 68,
+   "company": 67,
    "mentor": "Gregg Hart",
    "co_mentors": [],
    "co_mentoring": false,
@@ -4478,7 +4468,7 @@
   {
    "date": "2026-11-27",
    "date_estimated": false,
-   "company": 86,
+   "company": 85,
    "mentor": "Bob Sears",
    "co_mentors": [
     "Michael Woods"
@@ -4495,7 +4485,7 @@
   {
    "date": "2026-11-27",
    "date_estimated": false,
-   "company": 87,
+   "company": 86,
    "mentor": "Bob Sears",
    "co_mentors": [
     "Rick Hancock"
@@ -4705,77 +4695,77 @@
   {
    "created": "2026-07-01",
    "status": "working",
-   "company": 53
+   "company": 52
   },
   {
    "created": "2026-07-03",
    "status": "working",
-   "company": 54
+   "company": 53
   },
   {
    "created": "2026-07-05",
    "status": "working",
-   "company": 55
+   "company": 54
   },
   {
    "created": "2026-07-16",
    "status": "working",
-   "company": 56
+   "company": 55
   },
   {
    "created": "2026-07-18",
    "status": "working",
-   "company": 61
+   "company": 60
   },
   {
    "created": "2026-07-18",
+   "status": "working",
+   "company": 58
+  },
+  {
+   "created": "2026-07-19",
    "status": "working",
    "company": 59
   },
   {
    "created": "2026-07-19",
    "status": "working",
-   "company": 60
-  },
-  {
-   "created": "2026-07-19",
-   "status": "working",
-   "company": 58
+   "company": 57
   },
   {
    "created": "2026-07-20",
    "status": "working",
-   "company": 62
+   "company": 61
   },
   {
    "created": "2026-07-21",
    "status": "working",
-   "company": 57
+   "company": 56
   },
   {
    "created": "2026-07-22",
+   "status": "working",
+   "company": 63
+  },
+  {
+   "created": "2026-07-27",
    "status": "working",
    "company": 64
   },
   {
    "created": "2026-07-27",
    "status": "working",
-   "company": 65
+   "company": 62
   },
   {
-   "created": "2026-07-27",
+   "created": "2026-07-30",
    "status": "working",
-   "company": 63
+   "company": 65
   },
   {
    "created": "2026-07-30",
    "status": "working",
    "company": 66
-  },
-  {
-   "created": "2026-07-30",
-   "status": "working",
-   "company": 67
   },
   {
    "created": "2026-08-05",
@@ -4785,12 +4775,12 @@
   {
    "created": "2026-08-07",
    "status": "working",
-   "company": 68
+   "company": 67
   },
   {
    "created": "2026-08-19",
-   "status": "working",
-   "company": 69
+   "status": "completed",
+   "company": 68
   },
   {
    "created": "2026-08-21",
@@ -4800,22 +4790,17 @@
   {
    "created": "2026-09-01",
    "status": "working",
-   "company": 72
+   "company": 71
   },
   {
    "created": "2026-09-01",
    "status": "working",
-   "company": 73
+   "company": 72
   },
   {
    "created": "2026-09-06",
    "status": "working",
-   "company": 74
-  },
-  {
-   "created": "2026-09-07",
-   "status": "working",
-   "company": 76
+   "company": 73
   },
   {
    "created": "2026-09-07",
@@ -4823,104 +4808,109 @@
    "company": 75
   },
   {
+   "created": "2026-09-07",
+   "status": "working",
+   "company": 74
+  },
+  {
    "created": "2026-09-08",
    "status": "working",
-   "company": 77
+   "company": 76
   },
   {
    "created": "2026-09-12",
    "status": "working",
-   "company": 79
+   "company": 78
   },
   {
    "created": "2026-09-14",
-   "status": "working",
-   "company": 78
+   "status": "completed",
+   "company": 77
   },
   {
    "created": "2026-09-16",
    "status": "working",
-   "company": 80
+   "company": 79
   },
   {
    "created": "2026-09-29",
    "status": "working",
-   "company": 81
+   "company": 80
   },
   {
    "created": "2026-09-30",
    "status": "working",
-   "company": 81
+   "company": 80
   },
   {
    "created": "2026-10-02",
    "status": "working",
-   "company": 82
+   "company": 81
   },
   {
    "created": "2026-10-05",
    "status": "working",
-   "company": 84
+   "company": 83
   },
   {
    "created": "2026-10-08",
-   "status": "working",
-   "company": 83
+   "status": "completed",
+   "company": 82
   },
   {
    "created": "2026-10-14",
    "status": "working",
-   "company": 85
+   "company": 84
   },
   {
    "created": "2026-10-19",
    "status": "working",
-   "company": 86
+   "company": 85
   },
   {
    "created": "2026-10-26",
    "status": "working",
-   "company": 88
+   "company": 87
   },
   {
    "created": "2026-10-28",
    "status": "working",
-   "company": 87
+   "company": 86
   },
   {
    "created": "2026-11-06",
    "status": "working",
-   "company": 89
+   "company": 88
   },
   {
    "created": "2026-11-10",
    "status": "working",
-   "company": 90
+   "company": 89
   },
   {
    "created": "2026-11-13",
-   "status": "working",
-   "company": 91
+   "status": "completed",
+   "company": 90
   },
   {
    "created": "2026-11-16",
    "status": "working",
-   "company": 93
+   "company": 92
   },
   {
    "created": "2026-11-17",
    "status": "working",
-   "company": 92
+   "company": 91
   },
   {
    "created": "2026-11-24",
    "status": "working",
-   "company": 94
+   "company": 93
   },
   {
    "created": "2026-11-30",
    "status": "working",
-   "company": 94
+   "company": 93
   }
  ],
  "workshops": [
