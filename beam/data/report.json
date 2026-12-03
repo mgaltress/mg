@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-02T12:30:13+00:00",
+  "generated_at": "2026-12-03T16:38:28+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
   "data_through": "2026-11-27",
@@ -12,7 +12,7 @@
    "sessions_from_exports": 120,
    "sessions_from_api_capture": 61,
    "sessions_unlinked_to_company": 0,
-   "companies": 93,
+   "companies": 94,
    "engagements": 82
   },
   "definitions": {
@@ -1509,6 +1509,24 @@
    "areas_requested": [
     "Business Startup",
     "Marketing"
+   ]
+  },
+  {
+   "id": 94,
+   "created": "2026-12",
+   "pre_launch": false,
+   "industry": "Health, Wellness & Personal Care",
+   "ownership": [
+    "Woman-owned"
+   ],
+   "employees": "1-4",
+   "referral": [
+    "Friend or Relative"
+   ],
+   "areas_requested": [
+    "Business Startup",
+    "Marketing",
+    "Operations"
    ]
   }
  ],
