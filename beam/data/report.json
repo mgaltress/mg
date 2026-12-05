@@ -1,16 +1,16 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:02:01+00:00",
+  "generated_at": "2026-12-05T21:55:56+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
-  "data_through": "2026-12-02",
+  "data_through": "2026-12-05",
   "sources": {
    "session_exports": [
     "submissions_09_26_2026.csv"
    ],
    "sessions_from_exports": 120,
-   "sessions_from_api_capture": 64,
+   "sessions_from_api_capture": 65,
    "sessions_unlinked_to_company": 0,
    "companies": 94,
    "engagements": 83
@@ -4560,6 +4560,21 @@
    "type": "Video Conference",
    "topics": [
     "Accounting & Finance"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-05",
+   "date_estimated": false,
+   "company": 35,
+   "mentor": "Mitra Cline",
+   "co_mentors": [],
+   "co_mentoring": false,
+   "mentor_hours": 1.0,
+   "co_mentor_hours": null,
+   "type": null,
+   "topics": [
+    "Marketing"
    ],
    "source": "api"
   }
