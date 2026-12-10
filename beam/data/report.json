@@ -1,18 +1,18 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-09T00:48:17+00:00",
+  "generated_at": "2026-12-10T16:56:17+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
-  "data_through": "2026-12-05",
+  "data_through": "2026-12-09",
   "sources": {
    "session_exports": [
     "submissions_09_26_2026.csv"
    ],
    "sessions_from_exports": 120,
-   "sessions_from_api_capture": 66,
+   "sessions_from_api_capture": 69,
    "sessions_unlinked_to_company": 0,
-   "companies": 95,
+   "companies": 96,
    "engagements": 83
   },
   "definitions": {
@@ -1544,6 +1544,25 @@
    "areas_requested": [
     "Accounting & Finance",
     "Business Startup"
+   ]
+  },
+  {
+   "id": 96,
+   "created": "2026-12",
+   "pre_launch": false,
+   "industry": "Health, Wellness & Personal Care",
+   "ownership": [
+    "Woman-owned"
+   ],
+   "employees": "1-4",
+   "referral": [
+    "Friend or Relative",
+    "BEAM Client or Volunteer"
+   ],
+   "areas_requested": [
+    "Accounting & Finance",
+    "Business Startup",
+    "Marketing"
    ]
   }
  ],
@@ -4608,6 +4627,54 @@
    "topics": [
     "Marketing"
    ],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-08",
+   "date_estimated": false,
+   "company": 79,
+   "mentor": "Tom Phillips",
+   "co_mentors": [],
+   "co_mentoring": false,
+   "mentor_hours": 1.5,
+   "co_mentor_hours": null,
+   "type": "Video Conference",
+   "topics": [
+    "Operations"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-08",
+   "date_estimated": false,
+   "company": 81,
+   "mentor": "Tom Phillips",
+   "co_mentors": [
+    "Michael Kramer"
+   ],
+   "co_mentoring": true,
+   "mentor_hours": 2.0,
+   "co_mentor_hours": 1.0,
+   "type": "Video Conference",
+   "topics": [
+    "Accounting & Finance",
+    "Technology"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-09",
+   "date_estimated": false,
+   "company": 53,
+   "mentor": "Scott Kornspan",
+   "co_mentors": [
+    "Michael Woods"
+   ],
+   "co_mentoring": true,
+   "mentor_hours": 2.0,
+   "co_mentor_hours": 2.0,
+   "type": "Email",
+   "topics": [],
    "source": "api"
   }
  ],
