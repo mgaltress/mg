@@ -1,16 +1,16 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:56:17+00:00",
+  "generated_at": "2026-12-11T18:18:05+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
-  "data_through": "2026-12-09",
+  "data_through": "2026-12-10",
   "sources": {
    "session_exports": [
     "submissions_09_26_2026.csv"
    ],
    "sessions_from_exports": 120,
-   "sessions_from_api_capture": 69,
+   "sessions_from_api_capture": 70,
    "sessions_unlinked_to_company": 0,
    "companies": 96,
    "engagements": 83
@@ -4675,6 +4675,23 @@
    "co_mentor_hours": 2.0,
    "type": "Email",
    "topics": [],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-10",
+   "date_estimated": false,
+   "company": 53,
+   "mentor": "Scott Kornspan",
+   "co_mentors": [
+    "Michael Woods"
+   ],
+   "co_mentoring": true,
+   "mentor_hours": 0.5,
+   "co_mentor_hours": 1.5,
+   "type": "Email",
+   "topics": [
+    "Operations"
+   ],
    "source": "api"
   }
  ],
