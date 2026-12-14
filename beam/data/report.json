@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-13T16:06:21+00:00",
+  "generated_at": "2026-12-14T17:33:20+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
   "data_through": "2026-12-12",
@@ -10,7 +10,7 @@
     "submissions_09_26_2026.csv"
    ],
    "sessions_from_exports": 120,
-   "sessions_from_api_capture": 72,
+   "sessions_from_api_capture": 76,
    "sessions_unlinked_to_company": 0,
    "companies": 96,
    "engagements": 83
@@ -4696,6 +4696,40 @@
    "source": "api"
   },
   {
+   "date": "2026-12-09",
+   "date_estimated": false,
+   "company": 6,
+   "mentor": "Tom Phillips",
+   "co_mentors": [],
+   "co_mentoring": false,
+   "mentor_hours": 2.5,
+   "co_mentor_hours": null,
+   "type": "In Person",
+   "topics": [
+    "Accounting & Finance",
+    "Marketing",
+    "Operations"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-09",
+   "date_estimated": false,
+   "company": 55,
+   "mentor": "Tom Phillips",
+   "co_mentors": [],
+   "co_mentoring": false,
+   "mentor_hours": 1.5,
+   "co_mentor_hours": null,
+   "type": "In Person",
+   "topics": [
+    "Accounting & Finance",
+    "Marketing",
+    "Operations"
+   ],
+   "source": "api"
+  },
+  {
    "date": "2026-12-10",
    "date_estimated": false,
    "company": 53,
@@ -4713,6 +4747,25 @@
    "source": "api"
   },
   {
+   "date": "2026-12-10",
+   "date_estimated": false,
+   "company": 4,
+   "mentor": "Tom Phillips",
+   "co_mentors": [
+    "John Jaworski"
+   ],
+   "co_mentoring": true,
+   "mentor_hours": 2.0,
+   "co_mentor_hours": 2.0,
+   "type": "In Person",
+   "topics": [
+    "Accounting & Finance",
+    "Marketing",
+    "Operations"
+   ],
+   "source": "api"
+  },
+  {
    "date": "2026-12-12",
    "date_estimated": false,
    "company": 85,
@@ -4725,6 +4778,21 @@
    "topics": [
     "Accounting & Finance",
     "Marketing",
+    "Operations"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-12",
+   "date_estimated": false,
+   "company": 10,
+   "mentor": "Tom Phillips",
+   "co_mentors": [],
+   "co_mentoring": false,
+   "mentor_hours": 2.0,
+   "co_mentor_hours": null,
+   "type": "In Person",
+   "topics": [
     "Operations"
    ],
    "source": "api"
