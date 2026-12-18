@@ -1,16 +1,16 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-17T19:04:15+00:00",
+  "generated_at": "2026-12-18T08:24:15+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
-  "data_through": "2026-12-16",
+  "data_through": "2026-12-17",
   "sources": {
    "session_exports": [
     "submissions_09_26_2026.csv"
    ],
    "sessions_from_exports": 120,
-   "sessions_from_api_capture": 78,
+   "sessions_from_api_capture": 80,
    "sessions_unlinked_to_company": 0,
    "companies": 96,
    "engagements": 83
@@ -4826,6 +4826,37 @@
     "Operations"
    ],
    "source": "api"
+  },
+  {
+   "date": "2026-12-17",
+   "date_estimated": false,
+   "company": 53,
+   "mentor": "Scott Kornspan",
+   "co_mentors": [
+    "Michael Woods"
+   ],
+   "co_mentoring": true,
+   "mentor_hours": null,
+   "co_mentor_hours": 4.0,
+   "type": "In Person",
+   "topics": [
+    "Accounting & Finance",
+    "Operations"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-17",
+   "date_estimated": false,
+   "company": 94,
+   "mentor": "Mitra Cline",
+   "co_mentors": [],
+   "co_mentoring": false,
+   "mentor_hours": 1.0,
+   "co_mentor_hours": null,
+   "type": "In Person",
+   "topics": [],
+   "source": "api"
   }
  ],
  "engagements": [
@@ -5241,7 +5272,7 @@
   },
   {
    "created": "2026-12-03",
-   "status": "working",
+   "status": "completed",
    "company": 94
   }
  ],
