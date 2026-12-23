@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:27:00+00:00",
+  "generated_at": "2026-12-23T08:51:46+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
   "data_through": "2026-12-22",
@@ -13,7 +13,7 @@
    "sessions_from_api_capture": 84,
    "sessions_unlinked_to_company": 0,
    "companies": 96,
-   "engagements": 83
+   "engagements": 85
   },
   "definitions": {
    "session": "One 'BEAM Client Session Report' submission, dated by meeting date (submission date when the meeting date is missing: date_estimated=true). Sessions before the program start are counted in the start month (date_before_launch keeps the original date).",
@@ -5344,6 +5344,16 @@
    "created": "2026-12-03",
    "status": "completed",
    "company": 94
+  },
+  {
+   "created": "2026-12-22",
+   "status": "working",
+   "company": 96
+  },
+  {
+   "created": "2026-12-23",
+   "status": "working",
+   "company": 95
   }
  ],
  "workshops": [
