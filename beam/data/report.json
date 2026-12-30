@@ -1,16 +1,16 @@
 {
  "meta": {
   "schema_version": 1,
-  "generated_at": "2026-12-23T08:51:46+00:00",
+  "generated_at": "2026-12-30T20:48:07+00:00",
   "program_start": "2026-05",
   "data_from": "2026-05-01",
-  "data_through": "2026-12-22",
+  "data_through": "2026-12-29",
   "sources": {
    "session_exports": [
     "submissions_09_26_2026.csv"
    ],
    "sessions_from_exports": 120,
-   "sessions_from_api_capture": 84,
+   "sessions_from_api_capture": 86,
    "sessions_unlinked_to_company": 0,
    "companies": 96,
    "engagements": 85
@@ -4868,6 +4868,21 @@
    "source": "api"
   },
   {
+   "date": "2026-12-16",
+   "date_estimated": false,
+   "company": 69,
+   "mentor": "John Jaworski",
+   "co_mentors": [],
+   "co_mentoring": false,
+   "mentor_hours": null,
+   "co_mentor_hours": null,
+   "type": "Video Conference",
+   "topics": [
+    "Accounting & Finance"
+   ],
+   "source": "api"
+  },
+  {
    "date": "2026-12-17",
    "date_estimated": false,
    "company": 53,
@@ -4923,6 +4938,23 @@
    "mentor_hours": 1.0,
    "co_mentor_hours": null,
    "type": "Video Conference",
+   "topics": [
+    "Operations"
+   ],
+   "source": "api"
+  },
+  {
+   "date": "2026-12-29",
+   "date_estimated": false,
+   "company": 53,
+   "mentor": "Scott Kornspan",
+   "co_mentors": [
+    "Michael Woods"
+   ],
+   "co_mentoring": true,
+   "mentor_hours": null,
+   "co_mentor_hours": 1.0,
+   "type": "Phone",
    "topics": [
     "Operations"
    ],
